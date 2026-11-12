@@ -1,5 +1,5 @@
 // src/mocks/caroleConfig.ts
-// Copper Fox Collective (formerly CM Florals & Gifts) — local fallback config.
+// Copper Fox Collective local fallback config.
 // Mirrors the published site.json; bundled images are referenced via their
 // static imports (`.src`) so hashed /_next/static/media paths never go stale.
 import type { SiteConfig } from "@/types/site";

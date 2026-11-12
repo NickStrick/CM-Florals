@@ -7,8 +7,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.copper
 export const BUSINESS = {
   name: 'Copper Fox Collective',
   /** Former name — kept so searches for the old brand still find the new one. */
-  formerName: 'CM Florals & Gifts',
-  founder: 'Carole Murray',
+  founder: 'Sue Stricker, Carole Murray',
   email: 'shop@copperfoxcollective.com',
   telephone: '+1-630-448-0108',
   address: {
@@ -37,9 +36,6 @@ export const BUSINESS = {
     { days: ['Saturday'], opens: '09:00', closes: '13:00' },
   ],
   sameAs: [
-    'https://www.instagram.com/cm_florals/',
-    'https://www.tiktok.com/@cmflorals',
-    'https://www.facebook.com/profile.php?id=61578447401671',
   ],
   // Bump ?v= when og.jpg changes so social apps drop their cached preview.
   ogImage: '/og.jpg?v=2',
@@ -47,12 +43,10 @@ export const BUSINESS = {
 
 export const DEFAULT_TITLE = 'Copper Fox Collective | Gift Shop & Florist in St. Charles, IL';
 export const DEFAULT_DESCRIPTION =
-  'Copper Fox Collective (formerly CM Florals & Gifts) is a St. Charles, IL gift shop and florist on W Main St — handcrafted gifts from local artists, fresh flower arrangements, wedding & event florals, floral design classes, and bloom bar rentals.';
+  'Copper Fox Collective is a St. Charles, IL gift shop and florist on W Main St — handcrafted gifts from local artists, fresh flower arrangements, wedding & event florals, floral design classes, and bloom bar rentals.';
 
 export const KEYWORDS = [
   'Copper Fox Collective',
-  'CM Florals',
-  'CM Florals & Gifts',
   'St. Charles florist',
   'florist St. Charles IL',
   'flower shop St. Charles',
