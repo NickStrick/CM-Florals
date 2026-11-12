@@ -6,8 +6,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.copper
 
 export const BUSINESS = {
   name: 'Copper Fox Collective',
-  /** Former name — kept so searches for the old brand still find the new one. */
-  founder: 'Sue Stricker, Carole Murray',
+  founders: ['Sue Stricker', 'Carole Murray'],
   email: 'shop@copperfoxcollective.com',
   telephone: '+1-630-448-0108',
   address: {

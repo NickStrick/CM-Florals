@@ -364,7 +364,7 @@ export const mockSiteConfig: SiteConfig = {
       items: [
         {
           type: "instagram",
-          href: "https://www.instagram.com/cm_florals/",
+          href: "",
           label: "Instagram",
         },
         {
@@ -567,7 +567,7 @@ export const mockSiteConfig: SiteConfig = {
           },
           {
             label: "Instagram",
-            href: "https://www.instagram.com/cm_florals/",
+            href: "",
           },
           {
             label: "TikTok",
@@ -601,7 +601,7 @@ export const mockSiteConfig: SiteConfig = {
         socials: [
           {
             type: "instagram",
-            href: "https://www.instagram.com/cm_florals/",
+            href: "",
             label: "Instagram",
           },
           {
@@ -2584,7 +2584,7 @@ export const mockSiteConfig: SiteConfig = {
           items: [
             {
               type: "instagram",
-              href: "https://www.instagram.com/cm_florals/",
+              href: "",
               label: "Instagram",
             },
             {
@@ -2642,7 +2642,7 @@ export const mockSiteConfig: SiteConfig = {
             },
             {
               label: "Instagram",
-              href: "https://www.instagram.com/cm_florals/",
+              href: "",
             },
             {
               label: "Facebook",
@@ -2674,7 +2674,7 @@ export const mockSiteConfig: SiteConfig = {
           items: [
             {
               type: "instagram",
-              href: "https://www.instagram.com/cm_florals/",
+              href: "",
               label: "Instagram",
             },
             {
